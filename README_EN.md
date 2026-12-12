@@ -1,7 +1,7 @@
 <!-- GitHub Profile README.md (English Version) -->
 <!-- For tutorial reference, see docs/GitHubProfile.md -->
 
-### I am Engineer 🐵
+### I'm a Software Engineer 🐵
 [切換到中文](./README.md)
 <!--
 **chiisen/chiisen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -51,7 +51,7 @@ Maybe you want to know:
 [Todo List built with Superpowers to verify the Superpowers development workflow.](https://github.com/chiisen/superpowers_todo)  
 [A Todo List project for experiencing the complete Superpowers TDD workflow.](https://github.com/chiisen/superpowers_todo_tdd)  
 [Flutter Learning Notes: A feature-complete task management application.](https://github.com/chiisen/Flutter)  
-[MiniOC (Mini OpenCode — Bring the powerful OpenCode reasoning engine into your Telegram! Ensure absolute security through Docker containerization, creating the most lightweight, easy-to-use, and personalized AI assistant.)](https://github.com/chiisen/MiniOC)、  
+[MiniOC (Mini OpenCode) brings OpenCode to Telegram as a personal AI assistant. It runs in a Docker container to help isolate it from the host.](https://github.com/chiisen/MiniOC)、\
 [mini_bot.go (OpenClaw MVP Clone - Go Version for Self-learning)](https://github.com/chiisen/mini_bot.go)、  
 [mini_bot (OpenClaw MVP Clone - Python Version for Self-learning)](https://github.com/chiisen/mini_bot)、  
 [better-agents](https://github.com/chiisen/better-agents-html)、  
