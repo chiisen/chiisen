@@ -6,6 +6,7 @@ _Last updated: 2026-12-12_
 **chiisen/chiisen** 是一個 ✨ _特殊_ ✨ 儲存庫，因為它的 `README.md`（此檔案）出現在你的 GitHub 個人資料中。
 
 ## Recent issues
+- [DONE] #0006 中英文 README 重複列出 Python AI 生態與 Trae，文章分享的 Read More 誤連儲存庫清單。 [README.md:239] (fixed)
 - [DONE] #0005 英文 Spec-Kit 連結顯示 VibeCodingOpenSpec，與網址 spec-kit-todo 不符。 [README_EN.md:139] (fixed)
 - [DONE] #0004 PR #1 合併後首次統計卡執行 49017433546 失敗，尚無遠端 stats 分支。 [.github/workflows/stats.yml] (fixed)
 - [DONE] #0003 個人頁直接嵌入第三方統計卡，HTTP 200 錯誤圖會覆蓋正常顯示。需每天保留最近四張有效 SVG。 [README.md:245] (fixed)
@@ -36,6 +37,7 @@ _Last updated: 2026-12-12_
 - `CHANGELOG.md`
 - `.github/scripts/stats.test.mjs`
 - `.github/scripts/stats.mjs`
+- `//docs-axs.pages.dev`
 
 ## Open questions
 - None logged yet.
