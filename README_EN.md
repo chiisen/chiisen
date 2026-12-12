@@ -72,7 +72,7 @@ Claude Code plugin ralph-wiggum、
 [Google AI Studio](https://github.com/chiisen/Google_AI_Studio)、  
 [AnythingLLM RAG - Build Your Own On-Premises AI Customer Service System, AI Knowledge Base System, AI Smart Assistant, and AI Expert Robot](https://github.com/chiisen/AnythingLLM_RAG)、  
 [Nano Banana Pro Prompt Engineering Toolkit](https://github.com/chiisen/NanoBananaPro)  
-Cursor, Devin Desktop (formerly Windsurf), Trae, Lingma  
+Cursor, Devin Desktop (formerly Windsurf), Lingma
 
 ---
 
@@ -105,7 +105,6 @@ Personal AI Agent built inspired by [OpenClaw](https://github.com/openclaw/openc
 - mini_bot (OpenClaw MVP Clone - Python Version for Self-learning) <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />  
 🤖 Personal AI Agent built based on [OpenClaw](https://github.com/openclaw/openclaw) (formerly Clawdbot and Moltbot) concepts, referencing its architecture design  
 📚 Based on LiteLLM, supports multiple LLM providers, rich Python AI ecosystem, easy to extend and learn  
-📚 Rich Python AI ecosystem, easy to extend and learn  
 🔧 Basic tools: read/write/list directory  
 💾 Session persistence (JSONL format)  
 🧠 Long-term memory (MEMORY.md)  
@@ -136,7 +135,7 @@ Personal AI Agent built inspired by [OpenClaw](https://github.com/openclaw/openc
 <img src="./images/spec-kit-02.jpg" width="200">  
 <!-- 要空一行格式才不會亂 -->
 
-[🔗Repositories: `VibeCodingOpenSpec`](https://github.com/chiisen/spec-kit-todo)  
+[🔗Repositories: `spec-kit-todo`](https://github.com/chiisen/spec-kit-todo)
 
 ---
 
@@ -231,7 +230,7 @@ A stylish music game where players use four direction keys to control characters
 - ⭐️ Article Sharing (Continuously Growing🏃‍♂️):  
 <a href="https://docs-axs.pages.dev" target="_blank">🔗 "🏡 Article Sharing Website (Continuously Growing🏃‍♂️)(Hexo version)"</a>  
 
-<a href="https://github.com/chiisen?tab=repositories" target="_blank">🔗 Read More</a>  
+<a href="https://docs-axs.pages.dev" target="_blank">🔗 Read More</a>
 
 ---
 

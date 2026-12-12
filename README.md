@@ -71,7 +71,7 @@ Claude Code plugin ralph-wiggum、
 [Google AI Studio](https://github.com/chiisen/Google_AI_Studio)、  
 [AnythingLLM RAG - 打造自己的地端 AI 客服系統、AI 知識庫系統、AI 智慧助理、AI 專家機器人](https://github.com/chiisen/AnythingLLM_RAG)、  
 [Nano Banana Pro 提示詞工程神器](https://github.com/chiisen/NanoBananaPro)  
-Cursor、Devin Desktop（舊名 Windsurf）、Trae、Lingma  
+Cursor、Devin Desktop（舊名 Windsurf）、Lingma
 
 ---
 
@@ -104,7 +104,6 @@ Cursor、Devin Desktop（舊名 Windsurf）、Trae、Lingma
 - mini_bot (OpenClaw MVP 自學模仿專案 Python 版)  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />  
 🤖 基於 [OpenClaw](https://github.com/openclaw/openclaw)（舊名 Clawdbot、Moltbot）概念，參考其架構設計的 Personal AI Agent  
 📚 基於 LiteLLM 支援多種 LLM Provider，Python AI 生態資源豐富，易於擴充與學習  
-📚 Python AI 生態資源豐富，易於擴充與學習  
 🔧 基本工具：讀/寫/列目錄  
 💾 Session 持久化（JSONL 格式）  
 🧠 長期記憶（MEMORY.md）  
@@ -236,7 +235,7 @@ Cursor、Devin Desktop（舊名 Windsurf）、Trae、Lingma
 - ⭐️ 文章分享(持續累積中🏃‍♂️):  
 <a href="https://docs-axs.pages.dev" target="_blank">🔗 "🏡 文章分享介紹網站(持續累積中🏃‍♂️)(Hexo版)"</a>  
 
-<a href="https://github.com/chiisen?tab=repositories" target="_blank">🔗 Read More</a>  
+<a href="https://docs-axs.pages.dev" target="_blank">🔗 Read More</a>
 
 ---
 
