@@ -1,0 +1,52 @@
+name: 更新 GitHub 統計卡
+
+on:
+  schedule:
+    - cron: '17 22 * * *' # 台灣時間每天 06:17
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/stats.yml
+      - .github/scripts/stats*.mjs
+
+permissions:
+  contents: write
+
+concurrency: profile-stats
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - run: node --test .github/scripts/stats.test.mjs
+      - run: node .github/scripts/stats.mjs "$RUNNER_TEMP/cards"
+      - name: 驗證 SVG 結構
+        shell: pwsh
+        run: |
+          foreach ($name in 'stats-cn', 'stats-en', 'languages-cn', 'languages-en') {
+            $doc = [xml](Get-Content -Raw -LiteralPath "$env:RUNNER_TEMP/cards/$name.svg")
+            if ($doc.DocumentElement.NamespaceURI -ne 'http://www.w3.org/2000/svg') { throw $name }
+          }
+      - name: 僅將驗證通過的圖片推送至 stats 分支
+        run: |
+          if git ls-remote --exit-code origin refs/heads/stats; then
+            git fetch --depth=1 origin refs/heads/stats
+            git switch -c stats FETCH_HEAD
+          else
+            [ "$?" -eq 2 ] || exit 1
+            git switch --orphan stats
+          fi
+          cp "$RUNNER_TEMP/cards/"*.svg .
+          git add -- stats-{cn,en}.svg languages-{cn,en}.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore(stats): 更新中英文 GitHub 統計卡'
+          git push origin HEAD:refs/heads/stats

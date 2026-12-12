@@ -1,0 +1,34 @@
+import { mkdir, writeFile } from 'node:fs/promises';
+import { join } from 'node:path';
+
+const BASE = 'https://github-readme-stats.vercel.app/api';
+const COMMON = 'username=chiisen&hide_title=true&hide_border=true';
+const CARDS = {
+  stats: `${BASE}?${COMMON}&show_icons=true&include_all_commits=true&line_height=21&bg_color=0,EC6C6C,FFD479,FFFC79,73FA79&theme=graywhite`,
+  languages: `${BASE}/top-langs/?${COMMON}&layout=compact&bg_color=0,73FA79,73FDFF,D783FF&theme=graywhite`,
+};
+
+export async function generateCards(directory, request = fetch) {
+  const cards = [];
+  for (const locale of ['cn', 'en']) {
+    for (const [type, url] of Object.entries(CARDS)) {
+      const name = `${type}-${locale}.svg`;
+      const response = await request(`${url}&locale=${locale}`, { signal: AbortSignal.timeout(30000) });
+      if (!response.ok || !response.headers.get('content-type')?.startsWith('image/svg+xml')) {
+        throw new Error(`${name}: HTTP ${response.status}, expected SVG`);
+      }
+      const svg = (await response.text()).trim();
+      // 服務失敗時也可能回傳 HTTP 200 的 SVG 錯誤卡。
+      const marker = type === 'stats' ? 'commits' : 'lang-name';
+      if (!/^<svg\s/.test(svg) || !svg.endsWith('</svg>') ||
+          !svg.includes(`data-testid="${marker}"`) || svg.includes('data-testid="message"')) {
+        throw new Error(`${name}: invalid stats card`);
+      }
+      cards.push([name, svg]);
+    }
+  }
+  await mkdir(directory, { recursive: true });
+  for (const [name, svg] of cards) await writeFile(join(directory, name), svg + '\n');
+}
+
+if (import.meta.main) await generateCards(process.argv[2]);
