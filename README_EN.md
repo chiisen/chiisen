@@ -136,7 +136,7 @@ Personal AI Agent built inspired by [OpenClaw](https://github.com/openclaw/openc
 <img src="./images/spec-kit-02.jpg" width="200">  
 <!-- 要空一行格式才不會亂 -->
 
-[🔗Repositories: `VibeCodingOpenSpec`](https://github.com/chiisen/spec-kit-todo)  
+[🔗Repositories: `spec-kit-todo`](https://github.com/chiisen/spec-kit-todo)
 
 ---
 
