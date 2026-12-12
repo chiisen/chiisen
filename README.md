@@ -240,9 +240,9 @@ Cursor、Devin Desktop（舊名 Windsurf）、Trae、Lingma
 
 ---
 
-## ✨ Github 今年總結  
+## ✨ GitHub 統計
 
-<img align="" height="137px" src="https://github-readme-stats.vercel.app/api?username=chiisen&hide_title=true&hide_border=true&show_icons=true&include_all_commits=true&line_height=21&bg_color=0,EC6C6C,FFD479,FFFC79,73FA79&theme=graywhite&locale=cn" /><img align="" height="137px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chiisen&hide_title=true&hide_border=true&layout=compact&bg_color=0,73FA79,73FDFF,D783FF&theme=graywhite&locale=cn" />
+<img height="137" alt="GitHub 統計" src="https://raw.githubusercontent.com/chiisen/chiisen/stats/stats-cn.svg" /><img height="137" alt="常用程式語言" src="https://raw.githubusercontent.com/chiisen/chiisen/stats/languages-cn.svg" />
 
 ---
 
