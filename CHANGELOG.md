@@ -7,6 +7,9 @@
 
 ## [Unreleased]
 
+### Fixed
+- 修正中英文 GitHub 個人頁的打字動畫連結，改為開啟自己的開源作品網站。
+
 ### Changed
 - 中英文個人頁的工具清單將 Windsurf 改為 Devin Desktop，並註明舊名。
 - 學習清單的 Codex 筆記改標現用模型 GPT-6.2-Sol，並註明倉庫始於 GPT-5-Codex；CLine 改為官方拼法 Cline。
