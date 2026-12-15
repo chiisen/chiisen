@@ -8,6 +8,7 @@
 ## [Unreleased]
 
 ### Fixed
+- GitHub 統計卡收到無效 SVG 時改用另一個快取鍵重試一次，仍失敗時保留整組舊圖。
 - 移除中英文 README 重複的 Python AI 生態介紹與 Trae 項目，並將文章分享的 Read More 連結改回文章網站。
 - 修正英文版 README 中 Spec-Kit 的儲存庫名稱為 `spec-kit-todo`。
 - 修正英文自我介紹的文法，並將中英文 MiniOC 介紹中的安全保證改為說明 Docker 容器的隔離作用。
